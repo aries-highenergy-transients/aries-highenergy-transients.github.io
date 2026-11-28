@@ -1,6 +1,6 @@
 ---
 title: People
-lastmod: 2026-11-13
+lastmod: 2026-11-28
 type: page
 ---
 
@@ -579,10 +579,10 @@ Our former members have moved on to exciting academic opportunities worldwide:
   <div class="alumni-card" id="pranshu">
     <div>
       <div class="alumni-header-wrap">
-        <img src="/media/pranshu.jpg" alt="Dr. Kumar Pranshu" class="alumni-img scholar-img">
+        <img src="/media/pranshu.jpg" alt="Kumar Pranshu" class="alumni-img scholar-img">
         <div>
-          <h4>1. <span class="scholar-name">Dr. Kumar Pranshu</span></h4>
-          <span class="alumni-role-badge">PhD (2026)</span>
+          <h4>1. <span class="scholar-name">Kumar Pranshu</span></h4>
+          <span class="alumni-role-badge">Ph.D. defence pending</span>
           <p class="alumni-advisor">Group member: 2022–2026</p>
         </div>
       </div>
@@ -616,7 +616,7 @@ Our former members have moved on to exciting academic opportunities worldwide:
       <p class="scholar-role">Postdoctoral Researcher, IUCAA, Pune</p>
       <div class="modal-focus">I primarily work in the time-domain astronomy, astronomical surveys, astronomical transient detection, image subtraction techniques, and machine learning. My research has focused on developing the PyLMT transient detection pipeline for the 4-m International Liquid Mirror Telescope (ILMT), first astronomical liquid mirror telescope in the world.</div>
       <div class="modal-interests">Time-domain astronomy, Image subtraction, Transient surveys, Machine Learning, Supernovae, Variable Stars</div>
-      <div class="modal-bio">Dr. Kumar Pranshu was a member of the ARIES High Energy Astrophysics Group from 2022 to 2026. He has completed his Ph.D. and is taking up a postdoctoral position at IUCAA, Pune. His contributions at ARIES include the development of the PyLMT transient-detection pipeline for the 4-m International Liquid Mirror Telescope.</div>
+      <div class="modal-bio">Kumar Pranshu was a member of the ARIES High Energy Astrophysics Group from 2022 to 2026. His Ph.D. thesis defence is pending, and he is taking up a postdoctoral position at IUCAA, Pune. His contributions at ARIES include the development of the PyLMT transient-detection pipeline for the 4-m International Liquid Mirror Telescope.</div>
       <div class="modal-joined">2022</div>
       <div class="modal-pubs-first">
         <ol reversed>

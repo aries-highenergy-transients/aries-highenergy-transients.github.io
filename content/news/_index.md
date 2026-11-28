@@ -1,7 +1,7 @@
 ---
 title: "News"
 date: 2026-06-24
-lastmod: 2026-11-13
+lastmod: 2026-11-28
 type: page
 ---
 
@@ -11,9 +11,9 @@ Latest discoveries, research milestones, and institutional announcements from th
 
 ---
 
-### 1. Dr. Kumar Pranshu Completes His Ph.D. and Moves to IUCAA, Pune (November 2026)
+### 1. Kumar Pranshu Moves to IUCAA, Pune (November 2026)
 
-Congratulations to **Dr. Kumar Pranshu** on completing his Ph.D. and taking up a postdoctoral position at **IUCAA, Pune**!
+We wish **Kumar Pranshu** success as he takes up a postdoctoral position at **IUCAA, Pune**. His Ph.D. thesis defence is pending.
 
 A member of the ARIES High Energy Astrophysics Group from 2022 to 2026, Pranshu contributed to time-domain astronomy and the development of the **PyLMT transient-detection pipeline** for the **4-m International Liquid Mirror Telescope (ILMT)**. We thank him for his contributions to the group and wish him continued success in his research career.
 
